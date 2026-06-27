@@ -14,22 +14,48 @@
 # revenue = 500000
 # fixed_costs = 350000
 #
-# net_profit = calculate_profit(revenue, fixed_costs)
+# net_profit = calculate_profit(rev=revenue, costs=fixed_costs)
 
-def check_credit_score(income, debt):
-    if income <= 0:
-        return False
-    credit_load = (debt / income) * 100
-    if credit_load > 40:
-        return False
-    else:
-        return True
+# def check_credit_score(income, debt):
+#     if income <= 0:
+#         return False
+#     credit_load = (debt / income) * 100
+#     if credit_load > 40:
+#         return False
+#     else:
+#         return True
+#
+# income = 40000
+# debt = 18000
+#
+# if check_credit_score(income, debt):
+#     print("can get loan")
+# else:
+#     print("no")
 
-income = 40000
-debt = 18000
+#
+# def converter(amount, r, fee_percent = 0):
+#     total_suma = amount * r
+#     fee = total_suma * fee_percent
+#     return total_suma - fee
+#
+# suma = 1000
+# rate = 45
+#
+# print(f"Your money is {converter(suma, rate, 0.03)}")
 
-if check_credit_score(income, debt):
-    print("can get loan")
-else:
-    print("no")
+# def calculate_bonus(sales, rate, min_bonus=1500):
+#     bonus = sales * rate
+#     if bonus < min_bonus:
+#         return min_bonus
+#     return bonus
+#
+# manager1 = calculate_bonus(50000, 0.05)
+# manager2 = calculate_bonus(10000, 0.05, min_bonus=3000)
+# manager3 = calculate_bonus(10000, 0.05, 3000)
+# manager4 = calculate_bonus(rate=0.05, sales=10000)
+#
+# print(f"Бонус першого менеджера: {manager3}")
+# print(f"Бонус другого менеджера: {manager4}")
+
 
