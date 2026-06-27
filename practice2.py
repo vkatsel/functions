@@ -43,8 +43,19 @@
 # print(transactions_usd)
 
 
-raw_salaries = ["  1500", "2300 ", "  1850  ", "4000"]
+# raw_salaries = ["  1500", "2300 ", "  1850  ", "4000"]
+#
+# clean_sal = list(map(lambda x: int(x.strip()), raw_salaries))
+#
+# print(*clean_sal)
 
-clean_sal = list(map(lambda x: int(x.strip()), raw_salaries))
+# transfers = [50, 1500, 3200, 15, 25000, 400, 31000]
+# suspicious_tranasctions = list(filter(lambda t: t < 100 or t > 20000,
+#                                transfers))
+# print(suspicious_tranasctions)
 
-print(*clean_sal)
+#
+clients_r = ["Олександр", "Яна", "Костянтин", "Іван", "Марія"]
+clients = list(sorted(clients_r, key = len))
+print(clients)
+
